@@ -1,0 +1,1 @@
+{ "name":"baseline-broken","private":true,"scripts":{"typecheck":"tsc --noEmit"},"dependencies":{"openai":"^3.3.0"},"devDependencies":{"@types/node":"^22.10.7","typescript":"^5.7.3"} }
